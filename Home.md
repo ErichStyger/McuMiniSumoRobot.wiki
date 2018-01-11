@@ -1,6 +1,9 @@
 Welcome to the McuMiniSumoRobot wiki!
 
+This Wiki describes the details about the MCU Mini Sumo Robot.
+
 # Option: TP4056E LiPo Battery Charger
+Used to charge a LiPo batteries from a PC. Can be used in robot to charge the LiPo Battery from the 5V on the microcontroller board.
 
 ### Specification
 * Input voltage: 5V
@@ -10,6 +13,12 @@ Welcome to the McuMiniSumoRobot wiki!
 * Battery over-current protection current: 3 A
 * Input interface: Micro USB
 * Dimension: 2.6 x 1.7 cm
+
+### Charge LED Status (with USB/5V present)
+* Red ON,  Blue OFF: Charging
+* Red OFF, Blue ON : Charged
+* Red OFF, Blue OFF: Power in too
+* Red Flashing, Blue ON
 
 ### Products
 * 3x pack: https://www.banggood.com/3Pcs-USB-Lithium-Battery-Charger-Module-With-Charging-And-Protection-p-943767.html
