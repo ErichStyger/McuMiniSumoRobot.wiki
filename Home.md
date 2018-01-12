@@ -29,3 +29,5 @@ Example: https://www.banggood.com/USB-Lithium-Battery-Charger-Module-Board-With-
 ### Products
 * 3x pack: https://www.banggood.com/3Pcs-USB-Lithium-Battery-Charger-Module-With-Charging-And-Protection-p-943767.html
 * 3x pack: https://www.banggood.com/3Pcs-RobotDyn-TP4056-MicroUSB-18650-Li-Ion-Battery-Charger-Module-p-1248752.html
+
+IMPORTANT: if connecting the 5V input to the 5V output of the Nucleo Board on J6, do NOT turn on SW1! The 8V generated from U9 (LM2700) is fed into the Nulceo VIN (U10).
