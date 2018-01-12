@@ -21,10 +21,12 @@ Example: https://www.banggood.com/USB-Lithium-Battery-Charger-Module-Board-With-
 * Dimension: 2.6 x 1.7 cm
 
 ### Charge LED Status (with USB/5V present)
-* Red ON,  Blue OFF: Charging
-* Red OFF, Blue ON : Charged
-* Red OFF, Blue OFF: Power in too
-* Red Flashing, Blue ON
+| Red LED  | Blue LED | Status       |
+|:--------:|:--------:|--------------|
+| ON       | OFF      | Charging     |
+| OFF      | ON       | Charged      |
+| OFF      | OFF      | Power in too |
+| Flashing | OFF      | No battery   |
 
 ### Products
 * 3x pack: https://www.banggood.com/3Pcs-USB-Lithium-Battery-Charger-Module-With-Charging-And-Protection-p-943767.html
