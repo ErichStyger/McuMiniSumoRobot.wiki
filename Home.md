@@ -1,6 +1,16 @@
-Welcome to the McuMiniSumoRobot wiki!
+# Welcome to the McuMiniSumoRobot wiki!
 
 This Wiki describes the details about the MCU Mini Sumo Robot.
+This robot is a small (10x10 cm) open source robot suitable for Mini Sumo Robot competitions.
+
+* Sumo rules: http://robogames.net/rules/all-sumo.php
+* Video of sumo battles: https://www.youtube.com/watch?v=6QdSvEUpCgs
+
+# Software & Tools Used
+* Eclipse Oxygen 4.7.0 with GNU MCU Eclipse plugins:https://mcuoneclipse.com/2017/07/30/breathing-with-oxygen-diy-arm-cortex-m-cc-ide-and-toolchain-with-eclipse-oxygen/
+* GNU Tools for ARM Embedded 6 2017 Q1: https://developer.arm.com/open-source/gnu-toolchain/gnu-rm
+* Eclox 0.12.0: http://marketplace.eclipse.org/content/eclox
+* Doxygen 1.8.14: http://www.stack.nl/~dimitri/doxygen/index.html
 
 # Option: TP4056E LiPo Battery Charger
 Used to charge LiPo batteries from USB or 5V.
