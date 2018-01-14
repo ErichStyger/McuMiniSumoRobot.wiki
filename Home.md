@@ -5,8 +5,12 @@ This robot is a small (10x10 cm) open source robot suitable for Mini Sumo Robot 
 
 * Sumo rules: http://robogames.net/rules/all-sumo.php
 * Video of sumo battles: https://www.youtube.com/watch?v=6QdSvEUpCgs
-* [Blog Article: New Concept for 2018 Mini Sumo Roboter](https://mcuoneclipse.com/2017/12/17/new-concept-for-2018-mini-sumo-roboter/)
 ![](https://mcuoneclipse.files.wordpress.com/2017/12/sumo-robot-top-side.png)
+
+## Blog articles
+* [New Concept for 2018 Mini Sumo Roboter](https://mcuoneclipse.com/2017/12/17/new-concept-for-2018-mini-sumo-roboter/)
+* [Making Perfect Sticky DIY Sumo Robot Tires](https://mcuoneclipse.com/2017/12/28/making-perfect-sticky-diy-sumo-robot-tires/)
+* [Custom 3D Printed Magnetic Encoder Disks for Robotics Projects](https://mcuoneclipse.com/2018/01/13/custom-3d-printed-magnetic-encoder-disks-for-robotics-projects/)
 
 # Software & Tools Used
 * Eclipse Oxygen 4.7.0 with GNU MCU Eclipse plugins:https://mcuoneclipse.com/2017/07/30/breathing-with-oxygen-diy-arm-cortex-m-cc-ide-and-toolchain-with-eclipse-oxygen/
